@@ -37,12 +37,14 @@ Mobile Devices	@media screen and (max-width: 400px)	The buttons in the navigatio
 Additional Breakpoints	Inside variables.css	Includes extra body background color changes for testing purposes. (max-width: 1200px, max-width: 900px, etc.)
 
 ##🛠 Technologies Used
+
 *HTML5
 
 *CSS3 (Flexbox, Media Query, Custom Properties/Variables)
 
 ##🔗 View the Project
-To see this project live, click [Here](Add Your Live Project Link Here).
+
+<img width="1871" height="1373" alt="image" src="https://github.com/user-attachments/assets/fb10d0b5-769c-4640-b2c9-ec3a7af756b7" />
 
 ##✍️ Contributing
 Thank you for your feedback and contributions! Please feel free to open a Pull Request for any suggestions or improvements.
