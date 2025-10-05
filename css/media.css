@@ -1,0 +1,174 @@
+@import './theme.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: var(--ff-roboto);
+  line-height: 1.6;
+  background-color: var(--grey-10);
+  color: var(--grey-1);
+}
+
+.container {
+  max-width: 1200px;
+  /* border: 2px solid black; */
+  margin: 2rem auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  /* flex-wrap: wrap; */
+}
+
+nav img {
+  width: 200px;
+}
+
+button {
+  padding: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  /*! white space ile icindeki yazilar alt alta inmiyor */
+  border: 2px solid var(--red-dark);
+  font-family: var(--ff-yeon);
+  margin: 1rem 0.25rem;
+  font-size: var(--fs-lg);
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.btn-dark {
+  background-color: var(--red-dark);
+  color: var(--white);
+}
+
+.btn-light {
+  background-color: var(--whitet);
+  color: black;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                   header                                   */
+/* -------------------------------------------------------------------------- */
+
+header.hero {
+
+  display: flex;
+  margin: 2rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+header.hero h1,
+p {
+  line-height: var(--line-h-lg);
+}
+
+.section-text {
+  flex: 2;
+}
+
+.section-img {
+
+  flex: 1;
+}
+
+.section-img img {
+  width: 100%;
+  min-width: 200px;
+}
+
+/* ---------------------------------- card ---------------------------------- */
+
+main .card {
+  display: flex;
+  padding: 1rem;
+  margin: 1rem;
+  align-items: center;
+  border: 20px;
+  box-shadow:var(--shadow-dark);
+}
+
+main article img {
+  width: 100%;
+}
+
+article p,
+h2 {
+  margin: 0 1rem;
+  line-height: var(--line-h-lg);
+}
+
+main .card article {
+  flex: 1;
+}
+
+
+.card:nth-child(even) article:nth-child(2) {
+  order: -1;
+}
+
+/* ? bu yontemde bir cozum olabilir reverselemek icin */
+/*! .card:nth-child(even) {
+  !flex-direction: row-reverse;}*/
+
+/* -------------------------------------------------------------------------- */
+/*                                   media                                    */
+/* -------------------------------------------------------------------------- */
+
+@media screen and (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+
+  nav img{
+    width: 250px;
+  }
+
+  header.hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-img {
+    margin-bottom: 2rem;
+    order: -1;
+  }
+
+  .card {
+    flex-direction: column;
+  }
+
+  main .card article {
+    flex: 2;
+    margin-top: 1rem;
+
+  }
+
+  .card:nth-child(even) article:nth-child(2) {
+    order: 2;
+  }
+}
+
+
+@media screen and (max-width: 400px) {
+  .section-btn {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+  }
+}
